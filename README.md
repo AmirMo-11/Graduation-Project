@@ -107,12 +107,12 @@ Alongside the questions, the project delivers a typed and constrained SQL Server
 ```
 Graduation-Project/
 ├── README.md
-├── Student_Pulse_Project_Documentation.pdf   # Full project documentation
-├── Student_Digital_Habits_EDA.ipynb          # Python exploratory analysis
-├── 01_data_cleaning.sql                      # Staging, cleaning and typing (T-SQL)
-├── 02_star_schema_modeling.sql               # Star schema: FactStudentBehavior + dimensions
-├── 03_dataset_overview.sql                   # Profiling queries over the model
-└── 04_analysis.sql                           # Business-question analysis queries
+├── Student_Pulse_Project_Documentation.pdf        # Full project documentation
+├── Final_Student_Digital_Habits_EDA_Final.ipynb   # Python exploratory analysis
+├── 01_data_cleaning.sql                           # Staging, cleaning and typing (T-SQL)
+├── 02_star_schema_modeling.sql                    # Star schema: FactStudentBehavior + dimensions
+├── 03_dataset_overview.sql                        # Profiling queries over the model
+└── 04_analysis.sql                                # Business-question analysis queries
 ```
 
 ---
