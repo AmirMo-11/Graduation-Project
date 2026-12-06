@@ -8,7 +8,7 @@
 
 ## 📌 Project Overview
 
-Student Digital Habits is a data project about how students use digital technology, and what that use appears to cost them. It takes a survey-style dataset covering 50 countries, cleans and models it in SQL Server, explores it in Python, interrogates it with SQL business questions, and publishes the result as a Tableau workbook.
+Student Digital Habits is a data project about how students use digital technology, and what that use appears to cost them. It takes a survey-style dataset covering 50 countries, cleans and models it in SQL Server, explores it in Python, interrogates it with SQL business questions, and publishes the result as Tableau dashboards and a Power BI report.
 
 Every claim in the project is attached to a column, a query or a chart, and the analysis says **association** where it means association — not causation.
 
@@ -21,7 +21,7 @@ Four themes are measured throughout:
 - **Mental wellbeing** — sleep hours, stress level, anxiety score, depression score, wellbeing index.
 - **Digital risk and commerce** — cyberbullying exposure, adult content exposure, advertising exposure, impulse purchase score, monthly digital spending.
 
-Three artefacts make up the deliverable: the **Python notebook** (profiling, quality checks, figures), the **SQL Server database** (staging → typed table → star schema → analysis queries), and the **Tableau workbook** (5 dashboards, 39 worksheets on a flattened extract of the model).
+Three artefacts make up the deliverable: the **Python notebook** (profiling, quality checks, figures), the **SQL Server database** (staging → typed table → star schema → analysis queries), and the **Tableau workbook** (5 dashboards, 39 worksheets on a flattened extract of the model). The **Power BI report** carries the cleaning, the analysis and the same KPI set into a second reporting layer.
 
 ---
 
@@ -51,6 +51,7 @@ Three artefacts make up the deliverable: the **Python notebook** (profiling, qua
 | **Matplotlib, Seaborn** | Chart theme, histograms, bar panels, line trends, scatter and box plots |
 | **SQL Server (T-SQL, SSMS)** | Typed staging table, cleaning, constraints, star schema, profiling and the analysis questions |
 | **Tableau** | 25 calculated fields, 39 worksheets, 5 dashboards on a Hyper extract |
+| **Power BI** | Data cleaning and analysis, and the KPI report that presents the project's indicators |
 | **Excel / CSV** | Interchange between stages and the working copy of the cleaned file |
 
 ---
@@ -77,7 +78,7 @@ Alongside the questions, the project delivers a typed and constrained SQL Server
   - Data quality work: types, missing values, duplicates, outliers, consistency checks.
   - A SQL Server star schema: `FactStudentBehavior` plus seven dimensions and a country context table.
   - Four SQL business questions with their result sets.
-  - Five Tableau dashboards built on a flattened export of the model.
+  - Five Tableau dashboards built on a flattened export of the model, and a Power BI report on the same data.
   - Project documentation covering pipeline, model, EDA, SQL analysis, dashboards, insights and limitations.
 
 - **Out-of-Scope:**
@@ -95,7 +96,7 @@ Alongside the questions, the project delivers a typed and constrained SQL Server
 | :---: | :--- | :--- | :---: |
 | **Week 1** | Data Preparation | Requirement gathering, dataset selection, staging load, cleaning and typing | ✅ Done |
 | **Week 2** | Exploratory Analysis | Python EDA, quality checks, figures, SQL star schema and analysis queries | ✅ Done |
-| **Week 3** | Visual Dashboards | Tableau calculated fields, worksheets and the five dashboards | ✅ Done |
+| **Week 3** | Visual Dashboards | Tableau calculated fields, worksheets and the five dashboards, plus the Power BI KPI report | ✅ Done |
 | **Week 4** | Documentation | Insights extraction, project documentation and README | ✅ Done |
 | **Week 5** | Final Review | Infographic, final presentation prep and review | ⏳ Pending |
 
