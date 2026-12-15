@@ -98,7 +98,7 @@ Alongside the questions, the project delivers a typed and constrained SQL Server
 | **Week 2** | Exploratory Analysis | Python EDA, quality checks, figures, SQL star schema and analysis queries | ✅ Done |
 | **Week 3** | Visual Dashboards | Tableau calculated fields, worksheets and the five dashboards, plus the Power BI KPI report | ✅ Done |
 | **Week 4** | Documentation | Insights extraction, project documentation and README | ✅ Done |
-| **Week 5** | Final Review | Infographic, final presentation prep and review | ⏳ Pending |
+| **Week 5** | Final Review | Infographic, final presentation prep and review | ✅ Done |
 
 ---
 
