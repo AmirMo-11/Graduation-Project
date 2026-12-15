@@ -107,12 +107,14 @@ Alongside the questions, the project delivers a typed and constrained SQL Server
 ```
 Graduation-Project/
 ├── README.md
-├── Student_Pulse_Project_Documentation.pdf        # Full project documentation
-├── Final_Student_Digital_Habits_EDA_Final.ipynb   # Python exploratory analysis
-├── 01_data_cleaning.sql                           # Staging, cleaning and typing (T-SQL)
-├── 02_star_schema_modeling.sql                    # Star schema: FactStudentBehavior + dimensions
-├── 03_dataset_overview.sql                        # Profiling queries over the model
-└── 04_analysis.sql                                # Business-question analysis queries
+├── Student_Pulse_Project_Documentation.pdf              # Full project documentation
+├── Final_Student_Digital_Habits_EDA_Final.ipynb         # Python exploratory analysis
+├── Student_Digital_Habits_EDA_dashboard_style.ipynb     # Python analysis with dashboard styling
+├── Student_Digital_Habits_Deck_38slides_amir_link.pptx  # Final presentation (38 slides)
+├── 01_data_cleaning.sql                                 # Staging, cleaning and typing (T-SQL)
+├── 02_star_schema_modeling.sql                           # Star schema: FactStudentBehavior + dimensions
+├── 03_dataset_overview.sql                               # Profiling queries over the model
+└── 04_analysis.sql                                       # Business-question analysis queries
 ```
 
 ---
@@ -120,5 +122,6 @@ Graduation-Project/
 ## 🔗 Project Link
 
 - **GitHub Repository:** https://github.com/AmirMo-11/Graduation-Project
-- **Tableau Workbook:** _to be added_
-- **Google Drive Folder:** _to be added_
+- **Tableau Workbook (`FINAL.twbx`, 106.7 MB):** https://drive.google.com/file/d/1H9nrMr2VTIifTLuwsNQcvef5imcRwNZL/view
+- **Google Drive Folder (all project files):** https://drive.google.com/drive/folders/1fONR07HVpu5t-Khm4dtGKMaGAhLAEqjK
+- **Power BI Report:** _to be added_
